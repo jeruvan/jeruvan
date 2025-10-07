@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Jaru Muhammed
+# 👋 Hi, I'm Muhammed Jeruvan
 
-🎓 MSc in Data Science • 📊 Aspiring Data Analyst • 🧠 SQL • Python • Power BI • Tableau • Excel
+🎓 MSc in Data Science • 📊 Aspiring Data Analyst • 🧠 SQL • Python • Power BI • Tableau • Excel • Machine Learning 
 
 I turn messy data into clear decisions. On this GitHub you’ll find concise, business-focused data projects with reproducible notebooks, clean SQL, and dashboard walk-throughs.
 
