@@ -12,7 +12,7 @@ I turn messy operational and commercial data into clear decisions — dashboards
 
 ## Featured projects
 - **[Amazon Sales Analysis](https://github.com/jeruvan/Amazon_project)** — PostgreSQL analysis of 20,000+ e-commerce transactions: revenue, customer segmentation, product performance
-- **[Data Science Job Market Dashboard](https://github.com/jeruvan/powerbi-retail-sales-dashboard)** — Power BI dashboard from a survey of 630+ data professionals: salary, roles, work-life balance, languages
+- **[Retail Sales Dashboard](https://github.com/jeruvan/powerbi-retail-sales-dashboard)** — Power BI dashboard reporting revenue, orders and average order value, with top-product and city/region trends; star-schema model, DAX measures and slicers
 - **[Netflix Content Analysis](https://github.com/jeruvan/netflix-sql-project)** — SQL analysis of 8,800+ titles: content mix, ratings, countries, duration
 - **[Airbnb Market Insights](https://github.com/jeruvan/airbnb-tableau-dashboard)** — Tableau dashboard: listings, pricing, neighbourhood trends
 - **[World Layoffs SQL](https://github.com/jeruvan/world-layoffs-sql)** — end-to-end SQL cleaning pipeline; **[EDA](https://github.com/jeruvan/world-layoffs-sql-eda)** with rankings and rolling totals
