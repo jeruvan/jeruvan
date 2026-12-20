@@ -1,27 +1,28 @@
-# 👋 Hi, I'm Muhammed Jeruvan
+# Muhammed Jeruvan — Data Analyst
 
-🎓 MSc in Data Science • 📊 Aspiring Data Analyst • 🧠 SQL • Python • Power BI • Tableau • Excel • Machine Learning 
+MSc Data Science (Merit), University of Greenwich · London, UK · Open to relocation across the UK
 
-I turn messy data into clear decisions. On this GitHub you’ll find concise, business-focused data projects with reproducible notebooks, clean SQL, and dashboard walk-throughs.
+I turn messy operational and commercial data into clear decisions — dashboards, KPI reporting and SQL analysis that stakeholders can act on.
 
-## 🔧 Tech Stack
-- **Languages:** Python, SQL
-- **Analytics:** Excel (Pivot, Power Query), Power BI (DAX, data modeling), Tableau
-- **Python libs:** pandas, numpy, matplotlib, scikit-learn
-- **Data:** CSV, Excel, SQL, APIs (where applicable)
+## Skills
+- **SQL** — PostgreSQL, MySQL, SQL Server · CTEs, window functions, data cleaning
+- **Power BI** — Power Query, DAX, data modelling, interactive dashboards
+- **Python** — Pandas, NumPy, SciPy, Matplotlib · EDA and analysis
+- **Excel** — Pivot Tables, VLOOKUP, KPI reporting · **Tableau** — dashboards and visual analysis
 
-## 🌟 Featured Projects
-- 🛒 **Retail Sales Dashboard (Power BI)** — interactive KPIs, cohort & product performance  
-  Repo: `powerbi-retail-sales-dashboard` (includes `.pbix`, README, and screenshots placeholders)
-- 🧳 **Airbnb Market Insights (Tableau)** — listing supply, revenue trends, occupancy & host performance  
-  Repo: `airbnb-tableau-dashboard`
-- 🌎 **Global Tech Layoffs (SQL)** — end-to-end data cleaning & EDA with rolling trends  
-  Repos: `world-layoffs-sql-cleaning`, `world-layoffs-sql-eda`
-- 📈 **Excel Sales Analysis** — pivot dashboards with slicers & AOV trends  
-  Repo: `excel-sales-analysis`
+## Featured projects
+- **[Amazon Sales Analysis](https://github.com/jeruvan/Amazon_project)** — PostgreSQL analysis of 20,000+ e-commerce transactions: revenue, customer segmentation, product performance
+- **[Data Science Job Market Dashboard](https://github.com/jeruvan/powerbi-retail-sales-dashboard)** — Power BI dashboard from a survey of 630+ data professionals: salary, roles, work-life balance, languages
+- **[Netflix Content Analysis](https://github.com/jeruvan/netflix-sql-project)** — SQL analysis of 8,800+ titles: content mix, ratings, countries, duration
+- **[Airbnb Market Insights](https://github.com/jeruvan/airbnb-tableau-dashboard)** — Tableau dashboard: listings, pricing, neighbourhood trends
+- **[World Layoffs SQL](https://github.com/jeruvan/world-layoffs-sql)** — end-to-end SQL cleaning pipeline; **[EDA](https://github.com/jeruvan/world-layoffs-sql-eda)** with rankings and rolling totals
+- **[Excel Sales Analysis](https://github.com/jeruvan/excel-sales-analysis)** — PivotTable dashboard, AOV KPI, monthly trends
 
-## 📫 Contact
-- LinkedIn: <www.linkedin.com/in/muhammed-jeruvan-valiya-parambath-354167249>
-- Email: <jarumuhammed@gmail.com>
+## Experience
+- **Greggs, Newington** — Supervisor (Dec 2024–Oct 2026): led a team of 6–10, daily sales/KPI monitoring, stock forecasting, waste and inventory control
+- **Amazon FC, Barking** — Sortation Operative (current)
+- **Tracsis Traffic Data** — Surveyor (Nov 2025): commuter travel surveys
 
-> Tip: Check each repo’s README for screenshots and a short 60‑second “how to run” guide.
+## Contact
+- LinkedIn: https://www.linkedin.com/in/muhammed-jeruvan-valiya-parambath-354167249/
+- Email: jarumuhammed@gmail.com
